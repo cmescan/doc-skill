@@ -1,0 +1,5 @@
+{
+  "name": "documentar-produccion",
+  "version": "1.0.0",
+  "description": "Genera documentación Markdown de una carpeta de clases InterSystems."
+}

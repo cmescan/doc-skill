@@ -1,0 +1,11 @@
+{
+  "name": "doc-skill",
+  "owner": { "name": "Carlos Mesa" },
+  "plugins": [
+    {
+      "name": "documentar-produccion",
+      "source": "./",
+      "description": "Clases InterSystems → documentación Markdown."
+    }
+  ]
+}
