@@ -7,7 +7,7 @@ despliegue, operación y límites. Se activa sola al pedir documentar código o 
 ## Instalación
 
 ```text
-/plugin marketplace add <usuario>/<repo>        (o la ruta local a esta carpeta)
+/plugin marketplace add cmescan/doc-skill        (o la ruta local a esta carpeta)
 /plugin install documentar-produccion@doc-skill
 /reload-plugins
 ```
